@@ -1,9 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <title>Survey Form</title>
   </head>
 
-  <body></body>
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Please fill out the following survey:</p>
+    <form action="" id="survey-form">
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="name" id="name-label">Name</label>
+        <input type="text" id="name" name="name" required placeholder="e.g., John Doe" />
+
+        <label for="email" id="email-label">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="example@email.com"
+        />
+
+        <label for="number" id="number-label">Age</label>
+        <input
+          type="number"
+          id="number"
+          name="age"
+          min="6"
+          max="100"
+          required
+          placeholder="age"
+        />
+      </fieldset>
+
+      <fieldset>
+        <legend>Feedback</legend>
+
+        <label for="role">Which option best describes your current role?</label>
+        <select id="dropdown" name="role" required>
+          <option value="" disabled selected>Select an option</option>
+          <option value="student">Student</option>
+          <option value="full-time-job">Full-time job</option>
+          <option value="full-time-learner">Full-time learner</option>
+          <option value="prefer-not-to-say">Prefer not to say</option>
+          <option value="other">Other</option>
+        </select>
+
+        <p>How likely are you to recommend this project to a friend?</p>
+        <label><input type="radio" name="recommend" value="5" required /> Definitely</label>
+        <label><input type="radio" name="recommend" value="4" /> Probably</label>
+        <label><input type="radio" name="recommend" value="3" /> Not sure</label>
+        <label><input type="radio" name="recommend" value="2" /> Probably not</label>
+        <label><input type="radio" name="recommend" value="1" /> Definitely not</label>
+
+        <p>What would you like to see improved? (check all that apply)</p>
+        <label><input type="checkbox" name="improvements" value="design" /> Design</label>
+        <label><input type="checkbox" name="improvements" value="content" /> Content</label>
+        <label><input type="checkbox" name="improvements" value="usability" /> Usability</label>
+        <label><input type="checkbox" name="improvements" value="performance" /> Performance</label>
+
+        <label for="comments">Additional comments</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Enter your feedback here..."></textarea>
+
+        <button type="submit" id="submit">Submit</button>
+      </fieldset>
+    </form>
+  </body>
 </html>
